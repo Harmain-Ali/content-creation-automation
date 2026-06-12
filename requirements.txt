@@ -6,3 +6,5 @@ python-telegram-bot
 google-genai
 pydantic
 python-dotenv
+streamlit
+requests

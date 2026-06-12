@@ -13,7 +13,7 @@ async def telegram_webhook(request: Request):
     except KeyError:
         return {"status": "ignored", "reason": "Not a text message"}
 
-    # Trigger background job
+    # Trigger background job so API responds instantly
     generate_content_pipeline.delay(prompt=message, chat_id=chat_id)
 
     return {"status": "Task queued successfully"}
